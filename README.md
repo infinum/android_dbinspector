@@ -1,4 +1,4 @@
-![Download](https://img.shields.io/maven-central/v/com.infinum.dbinspector/dbinspector) ![Validate Gradle Wrapper](https://github.com/infinum/android_dbinspector/workflows/Validate%20Gradle%20Wrapper/badge.svg) ![Code analysis](https://github.com/infinum/android_dbinspector/workflows/Code%20analysis/badge.svg) [![CodeFactor](https://www.codefactor.io/repository/github/infinum/android_dbinspector/badge)](https://www.codefactor.io/repository/github/infinum/android_dbinspector) [![codecov](https://codecov.io/gh/infinum/android_dbinspector/branch/master/graph/badge.svg?token=LlJaXeahQC)](https://codecov.io/gh/infinum/android_dbinspector)
+![Download](https://img.shields.io/maven-central/v/com.infinum.dbinspector/dbinspector) [![CI](https://github.com/infinum/android_dbinspector/actions/workflows/CI.yml/badge.svg)](https://github.com/infinum/android_dbinspector/actions/workflows/CI.yml) [![CodeFactor](https://www.codefactor.io/repository/github/infinum/android_dbinspector/badge/master)](https://www.codefactor.io/repository/github/infinum/android_dbinspector/overview/master) [![codecov](https://codecov.io/gh/infinum/android_dbinspector/branch/master/graph/badge.svg?token=LlJaXeahQC)](https://codecov.io/gh/infinum/android_dbinspector)
 
 ### <img align="left" src="logo.svg" width="48">
 # DbInspector
@@ -148,8 +148,8 @@ Maintained and sponsored by [Infinum](https://infinum.com).
 <div align="center">
     <a href='https://infinum.com'>
     <picture>
-        <source srcset="https://assets.infinum.com/brand/logo/static/white.svg" media="(prefers-color-scheme: dark)">
-        <img src="https://assets.infinum.com/brand/logo/static/default.svg">
+        <source srcset="https://infinum.com/brand/logo/static/white.svg" media="(prefers-color-scheme: dark)">
+        <img src="https://infinum.com/brand/logo/static/default.svg">
     </picture>
     </a>
 </div>
